@@ -12,3 +12,4 @@ OneWay Backup is, as the name suggests, a one way backup creation tool. It creat
 1. Interface explained
 2. How to create a new project
 3. How to setup an email account to send reports
+4. Command line parameters
